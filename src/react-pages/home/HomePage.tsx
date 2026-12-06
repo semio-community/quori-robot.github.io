@@ -76,7 +76,7 @@ export default function HomePage({
 							href={url("/events/quori-community-build-workshop-2027/")}
 							size="large"
 							variant="primary"
-							ariaLabel="Quori Beta Program call for proposals"
+							ariaLabel="Quori Beta Program — Proposals due Dec 18: call for proposals"
 							className="col-span-1 md:col-span-2"
 						>
 							Quori Beta Program — Proposals due Dec 18
