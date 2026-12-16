@@ -1,0 +1,2 @@
+import{t as e}from"./ConnectSection.DzUuCt26.js";import{a as t}from"./dist.D8x2ff4x.js";import{t as n}from"./jsx-runtime.CAVSUwWZ.js";var r=n();function i({projects:n,content:i}){return(0,r.jsx)(t,{projects:n,content:i,baseUrl:`/pr-preview/pr-33/`,footerSection:(0,r.jsx)(e,{})})}export{i as default};
+//# sourceMappingURL=ProjectsPage.BgUu8ppL.js.map
