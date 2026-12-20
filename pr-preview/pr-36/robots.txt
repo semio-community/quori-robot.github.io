@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /pr-preview/
+Allow: /
+Sitemap: https://quori.org/pr-preview/pr-36/sitemap-index.xml
