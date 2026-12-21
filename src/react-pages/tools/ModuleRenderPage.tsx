@@ -1,3 +1,4 @@
+import { environmentMapUrl } from "@/components/ui/configurator3d/environmentMap";
 import { configurator3DModules } from "@/react-pages/platform/sections/configurator3d/spec";
 import { Environment, useProgress } from "@react-three/drei";
 import { Canvas, useThree } from "@react-three/fiber";
@@ -124,7 +125,7 @@ export default function ModuleRenderPage({
 				<Suspense fallback={null}>
 					<ModuleScene moduleId={moduleId} />
 				</Suspense>
-				<Environment preset="city" />
+				<Environment files={environmentMapUrl()} />
 			</Canvas>
 		</div>
 	);

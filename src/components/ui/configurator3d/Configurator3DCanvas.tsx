@@ -7,6 +7,7 @@ import { type Group, MathUtils } from "three";
 import { AnimatedModuleGroup } from "./AnimatedModuleGroup";
 import { CanvasVisibilityContext, useCanvasVisibility } from "./CanvasVisibilityContext";
 import { StaticGroundShadow } from "./StaticGroundShadow";
+import { environmentMapUrl } from "./environmentMap";
 import type { ConfigurationSpecification, ModuleId, ModuleSpecification, Vec3 } from "./types";
 
 type PresentationControlsProps = {
@@ -276,7 +277,7 @@ function Configurator3DCanvasImpl({
               position={[0, worldOffset[1] - 1.5, 0]}
               size={10 / 3}
             />*/}
-						<Environment preset="city" />
+						<Environment files={environmentMapUrl()} />
 					</ContextBridge>
 				</Canvas>
 			</CanvasVisibilityContext.Provider>
