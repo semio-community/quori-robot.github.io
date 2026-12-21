@@ -1,4 +1,5 @@
 import Section from "@/components/sections/Section";
+import { url } from "@/utils/url";
 import { SettingsMinimalistic } from "@solar-icons/react-perf/LineDuotone";
 import { clsx } from "clsx";
 import type React from "react";
@@ -166,7 +167,7 @@ export default function ModulesSection() {
 										return (
 											<>
 												<img
-													src={source.light}
+													src={url(source.light)}
 													alt={m.name}
 													className={clsx(
 														"w-full h-full object-cover group-hover:scale-110 transition-transform duration-300",
@@ -177,7 +178,7 @@ export default function ModulesSection() {
 												/>
 												{source.dark ? (
 													<img
-														src={source.dark}
+														src={url(source.dark)}
 														alt={m.name}
 														className="hidden dark:block w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
 														loading="lazy"
