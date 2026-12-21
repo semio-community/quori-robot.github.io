@@ -1,8 +1,9 @@
 import {
 	CallToActionButton,
-	MarketingPage,
-	type MarketingPageContent,
+	ContentPage,
+	type ContentPageContent,
 } from "@semio-community/ecosystem-site-core";
+import { siteTheme } from "@/site.theme";
 import {
 	Buildings2,
 	CalendarMark,
@@ -18,11 +19,11 @@ import {
 } from "@solar-icons/react-perf/LineDuotone";
 
 /**
- * Quori's Get Involved page content. Uses the shared `MarketingPage`
+ * Quori's Get Involved page content. Uses the shared `ContentPage`
  * content-block engine; the bespoke donate CTA (a button row plus a
  * fiscal-sponsor disclaimer) is supplied via a `custom` block.
  */
-const content: MarketingPageContent = {
+const content: ContentPageContent = {
 	hero: {
 		icon: <UserPlusRounded className="w-16 h-16 text-accent-three" />,
 		title: "Get Involved",
@@ -43,7 +44,7 @@ const content: MarketingPageContent = {
 			id: "donate",
 			title: "Support Quori Development",
 			subtitle: "Your donations enable us to advance open science in robotics",
-			containerClassName: "max-w-5xl mx-auto",
+			width: "5xl",
 			blocks: [
 				{
 					kind: "box",
@@ -160,7 +161,7 @@ const content: MarketingPageContent = {
 			title: "Join Our Mailing List",
 			subtitle: "Stay connected with the latest news, events, and opportunities",
 			variant: "tertiary",
-			containerClassName: "max-w-4xl mx-auto",
+			width: "4xl",
 			blocks: [
 				{
 					kind: "box",
@@ -234,5 +235,5 @@ const content: MarketingPageContent = {
 };
 
 export default function GetInvolvedPage() {
-	return <MarketingPage content={content} baseUrl={import.meta.env.BASE_URL} />;
+	return <ContentPage content={content} baseUrl={import.meta.env.BASE_URL} theme={siteTheme} />;
 }
