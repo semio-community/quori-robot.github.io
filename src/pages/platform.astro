@@ -1,19 +1,32 @@
 ---
+import SiteComponent from "@/components/site-components/SiteComponent.astro";
 import SiteShell from "@/layouts/SiteShell.astro";
-import PlatformPage from "@/react-pages/platform/PlatformPage";
+import data from "@/page-data/platform.json";
+import { siteComponents } from "@/site.components";
+import { siteTheme } from "@/site.theme";
+import {
+	ContentPageFromData,
+	contentPageComponentSlots,
+	parseContentPageData,
+} from "@semio-community/ecosystem-site-core/content-page-data";
 
-const meta = {
-  title: "Platform",
-  description:
-    "Explore the modular design, configuration builder, and evolution of the Quori social robot platform.",
-};
-const ogImage = "/og/Platform.png";
+/*
+ * The platform page is page data. Its configurator is the site's own code:
+ * each component section's code is drawn here, in the slot the section
+ * names, so it hydrates as an island inside the page.
+ */
+const page = parseContentPageData(data, { components: siteComponents });
+const slots = contentPageComponentSlots(page, siteComponents);
 ---
 
-    <SiteShell
-  title={meta.title}
-  description={meta.description}
-  ogImage={ogImage}
->
-      <PlatformPage client:load />
-    </SiteShell>
+<SiteShell title={page.meta.title} description={page.meta.description} ogImage="/og/Platform.png" fullWidth>
+	<ContentPageFromData data={data} components={siteComponents} baseUrl={import.meta.env.BASE_URL} theme={siteTheme}>
+		{
+			slots.map((component) => (
+				<Fragment slot={component.slot}>
+					<SiteComponent name={component.name} props={component.props} />
+				</Fragment>
+			))
+		}
+	</ContentPageFromData>
+</SiteShell>

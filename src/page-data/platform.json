@@ -1,0 +1,291 @@
+{
+	"meta": {
+		"title": "Platform",
+		"description": "Explore the modular design, configuration builder, and evolution of the Quori social robot platform."
+	},
+	"hero": {
+		"icon": "solar:cpu-bolt-line-duotone",
+		"iconTone": "accent-two",
+		"title": "Platform",
+		"description": "Explore the modular design, configuration options, and evolution of the Quori platform.",
+		"actions": [
+			{
+				"href": "#configurations",
+				"label": "Configurations",
+				"variant": "primary",
+				"indicator": "40"
+			},
+			{
+				"href": "#modules",
+				"label": "Modules",
+				"variant": "secondary",
+				"indicator": "7"
+			},
+			{
+				"href": "#comparison",
+				"label": "Comparison",
+				"variant": "tertiary"
+			}
+		]
+	},
+	"sections": [
+		{
+			"id": "configurations",
+			"layout": "component",
+			"title": "Configurations",
+			"intro": "Preview supported module combinations by toggling different parts. Drag the robot to rotate.",
+			"variant": "secondary",
+			"width": "6xl",
+			"name": "quori.configurator"
+		},
+		{
+			"id": "modules",
+			"layout": "cards",
+			"title": "Modules",
+			"intro": "Review each module and how it fits into Quori’s modular configurations.",
+			"variant": "primary",
+			"width": "4xl",
+			"marker": "image",
+			"style": "rows",
+			"imageSize": "half",
+			"alternate": true,
+			"ratio": "1:1",
+			"items": [
+				{
+					"id": "module-head",
+					"title": "Head",
+					"text": "Core sensing and expressive interaction surface.",
+					"list": [
+						"3-DOFs (pan, tilt, lift)",
+						"Integrated RGB+D camera",
+						"Touchscreen display",
+						"Pairs with mobile or stationary deployments",
+						"Mount point for smart speaker"
+					],
+					"image": {
+						"src": "/configurations/images/Head_light.gif",
+						"darkSrc": "/configurations/images/Head_dark.gif",
+						"alt": "",
+						"width": 500,
+						"height": 500
+					}
+				},
+				{
+					"id": "module-speaker",
+					"title": "Smart Speaker",
+					"text": "Audio input/output module for spoken dialogue and human-robot interaction.",
+					"list": [
+						"Can mount on head, torso, base, or stand",
+						"LED Light array for visual feedback",
+						"Physical control buttons"
+					],
+					"image": {
+						"src": "/configurations/images/Speaker_light.gif",
+						"darkSrc": "/configurations/images/Speaker_dark.gif",
+						"alt": "",
+						"width": 500,
+						"height": 500
+					}
+				},
+				{
+					"id": "module-base",
+					"title": "Mobile Base",
+					"text": "Locomotion platform for navigation and mobile studies.",
+					"list": [
+						"Holonomic 3-DOF control of (x, y, θ)",
+						"Integrated LiDAR sensors",
+						"LED Light array for visual feedback",
+						"Storage compartment",
+						"Battery pack and charging port"
+					],
+					"image": {
+						"src": "/configurations/images/Base_light.gif",
+						"darkSrc": "/configurations/images/Base_dark.gif",
+						"alt": "",
+						"width": 500,
+						"height": 500
+					}
+				},
+				{
+					"id": "module-chest",
+					"title": "Chest",
+					"text": "Front fascia for sensors, displays, and branding.",
+					"list": [
+						"Sits on the front of the torso",
+						"Customizable design for branding"
+					],
+					"image": {
+						"src": "/configurations/images/Chest_light.gif",
+						"darkSrc": "/configurations/images/Chest_dark.gif",
+						"alt": "",
+						"width": 500,
+						"height": 500
+					}
+				},
+				{
+					"id": "module-arms",
+					"title": "Arms",
+					"text": "Optional manipulation modules mounted behind the torso.",
+					"list": [
+						"LED Light arrays for visual feedback",
+						"Can be used with or without chest",
+						"4-DOF per arm (shoulder flexion/abduction and elbow rotation/flexion)"
+					],
+					"image": {
+						"src": "/configurations/images/Arms_light.gif",
+						"darkSrc": "/configurations/images/Arms_dark.gif",
+						"alt": "",
+						"width": 500,
+						"height": 500
+					}
+				},
+				{
+					"id": "module-torso",
+					"title": "Torso",
+					"text": "Adds stability and mounting space for arms and chest modules.",
+					"list": [
+						"Supports chest fascia and arm mounts",
+						"Typical bridge between base/stand and head",
+						"Utilizes the modular connector design as other modules for quick and easy swapping"
+					],
+					"image": {
+						"src": "/configurations/images/Torso_light.gif",
+						"darkSrc": "/configurations/images/Torso_dark.gif",
+						"alt": "",
+						"width": 500,
+						"height": 500
+					}
+				},
+				{
+					"id": "module-stand",
+					"title": "Stand",
+					"text": "Stationary base option.",
+					"list": [
+						"Swap-in option for base configurations",
+						"Stable, compact footprint",
+						"Ideal for development or stationary deployments"
+					],
+					"image": {
+						"src": "/configurations/images/Stand_light.gif",
+						"darkSrc": "/configurations/images/Stand_dark.gif",
+						"alt": "",
+						"width": 500,
+						"height": 500
+					}
+				}
+			]
+		},
+		{
+			"id": "comparison",
+			"title": "Quori V1 vs V2",
+			"intro": "A quick snapshot of what's new in the latest generation.",
+			"variant": "tertiary",
+			"width": "5xl",
+			"blocks": [
+				{
+					"kind": "table",
+					"caption": "Model comparison",
+					"rowHeader": "Feature",
+					"columns": [
+						{
+							"label": "Quori V2"
+						},
+						{
+							"label": "Quori V1"
+						}
+					],
+					"rows": [
+						{
+							"header": "Availability",
+							"description": "Access to hardware for research teams.",
+							"cells": [
+								"NSF-funded manufacturing and distribution of 50 robots.",
+								"10 units distributed to select US research institutions."
+							]
+						},
+						{
+							"header": "Hardware modularity",
+							"description": "Swap or upgrade major components.",
+							"cells": [
+								"Seven modules: head, speaker, torso, chest, arms, mobile base, stand.",
+								"Integrated head, torso, spine, arms, and base with removable panels."
+							]
+						},
+						{
+							"header": "Sensors and perception",
+							"description": "Core sensing payload for HRI studies.",
+							"cells": [
+								"RGB+D camera, IMUs, dual LiDARs, microphone array, light arrays.",
+								"Depth + RGB cameras, microphone array, touch and proximity sensors."
+							]
+						},
+						{
+							"header": "Interaction surfaces",
+							"description": "How Quori communicates and expresses intent.",
+							"cells": [
+								"Touchscreen display, light arrays, and modular arms.",
+								"Rear-projected animated face and gesturing arms."
+							]
+						},
+						{
+							"header": "Degrees of freedom",
+							"description": "Key articulation and mobility degrees.",
+							"cells": [
+								"3-DOF head, 4-DOF per arm, holonomic base (x, y, θ).",
+								"2-DOF per arm, turret rotation, articulated spine, holonomic base."
+							]
+						},
+						{
+							"header": "Mobility and form factor",
+							"description": "Locomotion and physical configuration options.",
+							"cells": [
+								"Holonomic 3-DOF base with telescoping pole and onboard storage.",
+								"Omnidirectional base with bowing spine, ADA-compliant footprint."
+							]
+						},
+						{
+							"header": "Software stack",
+							"description": "Core autonomy, social behaviors, and tooling.",
+							"cells": [
+								"ROS 2 autonomy, social behavior layer, and GUI dev tools.",
+								"ROS-based control interfaces plus browser tools for content."
+							]
+						}
+					],
+					"footnote": "Temporary values for illustration; update with final specs as they are finalized."
+				}
+			]
+		},
+		{
+			"id": "connect",
+			"title": "Connect With Us",
+			"intro": "Join our community and stay informed about our initiatives",
+			"variant": "tertiary",
+			"width": "4xl",
+			"blocks": [
+				{
+					"kind": "ctaRow",
+					"buttons": [
+						{
+							"href": "https://donate.semio.community/b/00w3cv77McUD6Ob2A7a7C01",
+							"label": "Make a Donation",
+							"variant": "primary"
+						},
+						{
+							"href": "mailto:info@semio.ai",
+							"label": "Contact Us",
+							"variant": "secondary",
+							"ariaLabel": "Email info@semio.ai"
+						},
+						{
+							"href": "https://forms.gle/RaU4n2BHMzENj94f8",
+							"label": "Join the Mailing List",
+							"variant": "tertiary",
+							"ariaLabel": "Join the Quori mailing list"
+						}
+					]
+				}
+			]
+		}
+	]
+}

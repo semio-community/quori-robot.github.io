@@ -42,7 +42,11 @@ export default defineConfig({
     // Tailwind v4 is handled via Vite plugin below
     sitemap(),
     mdx(),
-    robotsTxt(),
+    robotsTxt({
+      // Pull request previews are published under /pr-preview/ on the live
+      // address; they must not be indexed as part of the live site.
+      policy: [{ userAgent: "*", allow: "/", disallow: "/pr-preview/" }],
+    }),
     webmanifest({
       // See: https://github.com/alextim/astro-lib/blob/main/packages/astro-webmanifest/README.md
       /**
@@ -131,8 +135,10 @@ export default defineConfig({
   // ! Please remember to replace the following site property with your own domain
   //   When moving to the custom domain (quori.org), set site to "https://quori.org" and base to "/".
   site: "https://quori.org",
+  // Astro writes redirect targets as given, so the base path is added here;
+  // without it a preview's /community redirect would leave the preview.
   redirects: {
-    "/community": "/contributors/#partners",
+    "/community": `${(process.env.PR_PREVIEW_PATH || "/").replace(/\/$/, "")}/contributors/#partners`,
   },
   // Use repo base path for GitHub Pages; override via PR_PREVIEW_PATH when needed
   //   For quori.org deployments, use base: process.env.PR_PREVIEW_PATH || "/"
