@@ -1,8 +1,11 @@
 ---
 import { LabFixturePage, labFixturePage, labPaths, labTheme } from "@semio-community/ecosystem-site-core/lab";
 import type { LabLook, LabVariant } from "@semio-community/ecosystem-site-core/lab";
+import SiteComponent from "@/components/site-components/SiteComponent.astro";
 import SiteShell from "@/layouts/SiteShell.astro";
+import { siteComponents } from "@/site.components";
 import { siteTheme } from "@/site.theme";
+import { contentPageComponentSlots } from "@semio-community/ecosystem-site-core/content-page-data";
 
 /*
  * The layout lab: a sample page that uses every block and section setting
@@ -27,7 +30,11 @@ interface Props {
 }
 
 const { variant, look } = Astro.props;
-const { meta } = labFixturePage(variant);
+// The sample page has a section for each of the site's components, drawn
+// in its slot as on any content page.
+const page = labFixturePage(variant, siteComponents);
+const { meta } = page;
+const slots = contentPageComponentSlots(page, siteComponents);
 ---
 
 <SiteShell title={meta.title} description={meta.description} fullWidth theme={labTheme(look, siteTheme)}>
@@ -37,6 +44,15 @@ const { meta } = labFixturePage(variant);
       look={look}
       siteTheme={siteTheme}
       baseUrl={import.meta.env.BASE_URL}
-    />
+      components={siteComponents}
+    >
+      {
+        slots.map((component) => (
+          <Fragment slot={component.slot}>
+            <SiteComponent name={component.name} props={component.props} />
+          </Fragment>
+        ))
+      }
+    </LabFixturePage>
   </div>
 </SiteShell>

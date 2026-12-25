@@ -1,0 +1,24 @@
+---
+/*
+ * Draws one of the site components a page places by name. Astro hydrates
+ * a component only where it is written with its client directive, so
+ * each name has its own branch here. A name the site registers without a
+ * branch fails the build rather than leaving its section empty.
+ */
+import QuoriConfigurator from "./QuoriConfigurator";
+
+interface Props {
+	name: string;
+	/** The props the page gives, already checked against the component's schema. */
+	props: unknown;
+}
+
+const DRAWN = ["quori.configurator"];
+
+const { name } = Astro.props;
+if (!DRAWN.includes(name)) {
+	throw new Error(`SiteComponent: the site registers "${name}" but has no code to draw it.`);
+}
+---
+
+{name === "quori.configurator" && <QuoriConfigurator client:visible />}
