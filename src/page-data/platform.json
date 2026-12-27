@@ -13,13 +13,13 @@
 				"href": "#configurations",
 				"label": "Configurations",
 				"variant": "primary",
-				"indicator": "40"
+				"indicator": { "count": "quori.configurations" }
 			},
 			{
 				"href": "#modules",
 				"label": "Modules",
 				"variant": "secondary",
-				"indicator": "7"
+				"indicator": { "count": "quori.modules" }
 			},
 			{
 				"href": "#comparison",

@@ -3,6 +3,7 @@ import SiteComponent from "@/components/site-components/SiteComponent.astro";
 import SiteShell from "@/layouts/SiteShell.astro";
 import data from "@/page-data/platform.json";
 import { siteComponents } from "@/site.components";
+import { siteCounts, siteCountValues } from "@/site.counts";
 import { siteTheme } from "@/site.theme";
 import {
 	ContentPageFromData,
@@ -13,14 +14,22 @@ import {
 /*
  * The platform page is page data. Its configurator is the site's own code:
  * each component section's code is drawn here, in the slot the section
- * names, so it hydrates as an island inside the page.
+ * names, so it hydrates as an island inside the page. Its figures are
+ * counts the site works out when it builds.
  */
-const page = parseContentPageData(data, { components: siteComponents });
+const page = parseContentPageData(data, { components: siteComponents, counts: siteCounts });
 const slots = contentPageComponentSlots(page, siteComponents);
 ---
 
 <SiteShell title={page.meta.title} description={page.meta.description} ogImage="/og/Platform.png" fullWidth>
-	<ContentPageFromData data={data} components={siteComponents} baseUrl={import.meta.env.BASE_URL} theme={siteTheme}>
+	<ContentPageFromData
+		data={data}
+		components={siteComponents}
+		counts={siteCounts}
+		countValues={siteCountValues}
+		baseUrl={import.meta.env.BASE_URL}
+		theme={siteTheme}
+	>
 		{
 			slots.map((component) => (
 				<Fragment slot={component.slot}>
