@@ -1,2 +1,0 @@
-import{t as e}from"./ConnectSection.DF6ej47q.js";import{a as t}from"./dist.Di1Qa0Vh.js";import{H as n}from"./proxy.CsyrSsJD.js";var r=n();function i({projects:n,content:i}){return(0,r.jsx)(t,{projects:n,content:i,baseUrl:`/pr-preview/pr-38/`,footerSection:(0,r.jsx)(e,{})})}export{i as default};
-//# sourceMappingURL=ProjectsPage.Dd22iVnr.js.map
