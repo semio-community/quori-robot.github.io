@@ -6,6 +6,7 @@
  * branch fails the build rather than leaving its section empty.
  */
 import QuoriConfigurator from "./QuoriConfigurator";
+import QuoriModuleCarousel from "./QuoriModuleCarousel";
 
 interface Props {
 	name: string;
@@ -13,7 +14,7 @@ interface Props {
 	props: unknown;
 }
 
-const DRAWN = ["quori.configurator"];
+const DRAWN = ["quori.configurator", "quori.module-carousel"];
 
 const { name } = Astro.props;
 if (!DRAWN.includes(name)) {
@@ -22,3 +23,5 @@ if (!DRAWN.includes(name)) {
 ---
 
 {name === "quori.configurator" && <QuoriConfigurator client:visible />}
+{/* It opens the page, so it is on screen at once and needs no waiting to be seen. */}
+{name === "quori.module-carousel" && <QuoriModuleCarousel client:load />}

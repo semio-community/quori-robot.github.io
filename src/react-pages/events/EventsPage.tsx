@@ -1,4 +1,4 @@
-import ConnectSection from "@/react-pages/home/sections/ConnectSection";
+import ConnectSection from "@/components/sections/ConnectSection";
 import { EventsPage as SharedEventsPage } from "@semio-community/ecosystem-site-core";
 import { Calendar } from "@solar-icons/react-perf/LineDuotone";
 import type React from "react";
