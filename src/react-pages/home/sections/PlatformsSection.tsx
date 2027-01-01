@@ -68,14 +68,14 @@ export default function PlatformsSection({
 			variant="tertiary"
 			className={className}
 		>
-			<div className="max-w-5xl mx-auto">
+			<div>
 				<div
 					className={`bg-special-lighter rounded-lg p-8 border border-special mb-8 backdrop-blur-lg ${
 						cardClassName || ""
 					}`}
 				>
 					{primaryCopy ? (
-						<div className="text-lg leading-relaxed text-center mb-6">
+						<div className="esc-text text-lg leading-relaxed text-center mb-6">
 							{typeof primaryCopy === "string" ? <p>{primaryCopy}</p> : primaryCopy}
 						</div>
 					) : null}

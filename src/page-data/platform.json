@@ -35,7 +35,6 @@
 			"title": "Configurations",
 			"intro": "Preview supported module combinations by toggling different parts. Drag the robot to rotate.",
 			"variant": "secondary",
-			"width": "6xl",
 			"name": "quori.configurator"
 		},
 		{
@@ -44,7 +43,6 @@
 			"title": "Modules",
 			"intro": "Review each module and how it fits into Quori’s modular configurations.",
 			"variant": "primary",
-			"width": "4xl",
 			"marker": "image",
 			"style": "rows",
 			"imageSize": "half",
@@ -180,7 +178,6 @@
 			"title": "Quori V1 vs V2",
 			"intro": "A quick snapshot of what's new in the latest generation.",
 			"variant": "tertiary",
-			"width": "5xl",
 			"blocks": [
 				{
 					"kind": "table",
@@ -261,7 +258,6 @@
 			"title": "Connect With Us",
 			"intro": "Join our community and stay informed about our initiatives",
 			"variant": "tertiary",
-			"width": "4xl",
 			"blocks": [
 				{
 					"kind": "ctaRow",

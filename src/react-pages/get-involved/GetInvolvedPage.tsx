@@ -44,7 +44,6 @@ const content: ContentPageContent = {
 			id: "donate",
 			title: "Support Quori Development",
 			subtitle: "Your donations enable us to advance open science in robotics",
-			width: "5xl",
 			blocks: [
 				{
 					kind: "box",
@@ -161,7 +160,6 @@ const content: ContentPageContent = {
 			title: "Join Our Mailing List",
 			subtitle: "Stay connected with the latest news, events, and opportunities",
 			variant: "tertiary",
-			width: "4xl",
 			blocks: [
 				{
 					kind: "box",

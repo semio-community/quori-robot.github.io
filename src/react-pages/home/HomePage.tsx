@@ -64,7 +64,7 @@ export default function HomePage({
 				</div>
 
 				<div className="bg-linear-to-bl from-accent-three/10 to-accent-base/10 rounded-lg p-8 border border-accent-three/20 backdrop-blur-lg text-center text-lg flex flex-col gap-6">
-					<div>
+					<div className="esc-text">
 						Quori is a not-for-profit, low-cost, modular, open-source social robot platform designed{" "}
 						<span className="italic">with</span> the HRI community{" "}
 						<span className="italic">for</span> the HRI community.

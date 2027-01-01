@@ -64,11 +64,11 @@ export default function ContributorsSection({
 			subtitle="Sustaining open, reproducible HRI research through multidisciplinary collaboration among academia, industry, and the public sector."
 			variant="tertiary"
 		>
-			<div className="text-center text-color-600 dark:text-color-400 mb-6">
+			<div className="esc-text text-center text-color-600 dark:text-color-400 mb-6">
 				The Quori project is made possible through the contributions of partners
 				<br className="hidden md:block" /> spanning academia, industry, and government.
 			</div>
-			<div className="max-w-5xl mx-auto space-y-8">
+			<div className="space-y-8">
 				{contributors.length > 0 && (
 					<div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
 						{contributors.map((org) => (
@@ -82,7 +82,7 @@ export default function ContributorsSection({
 					</div>
 				)}
 
-				<div className="text-center text-color-600 dark:text-color-400">
+				<div className="esc-text text-center text-color-600 dark:text-color-400">
 					The development of Quori v2 is supported by NSF IIS grants{" "}
 					<a
 						className={awardLinkClass}
