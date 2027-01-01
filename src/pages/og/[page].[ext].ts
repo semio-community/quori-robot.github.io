@@ -16,8 +16,8 @@ const STATIC_PAGES: Record<string, OgImageProps> = {
 		title: siteConfig.title,
 		description: siteConfig.description,
 	},
-	features: {
-		title: "Features",
+	platform: {
+		title: "Platform",
 		description:
 			"Explore the modular design, configuration builder, and evolution of the Quori social robot platform.",
 	},

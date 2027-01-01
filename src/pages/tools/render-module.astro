@@ -1,5 +1,9 @@
 ---
 import ModuleRenderPage from "@/react-pages/tools/ModuleRenderPage";
+
+// This page renders its own head, so it repeats BaseHead's rule: a build with
+// its own base path is a preview, and must not be indexed as the live site.
+const isPreview = import.meta.env.BASE_URL !== "/";
 ---
 
 <html lang="en">
@@ -9,6 +13,7 @@ import ModuleRenderPage from "@/react-pages/tools/ModuleRenderPage";
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
+    {isPreview && <meta content="noindex" name="robots" />}
     <style>
       html,
       body {
