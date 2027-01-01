@@ -7,6 +7,7 @@ import {
 	getActiveSiteContext,
 	type QueryCollection,
 } from "@semio-community/ecosystem-site-core";
+import { toContentPageRecords } from "@semio-community/ecosystem-site-core/content-page-data";
 import { loadEntry } from "@/utils/content-loader";
 import { isDraftVisible } from "@/utils/drafts";
 
@@ -74,3 +75,25 @@ export const {
 	// rather than an "Unknown Authors" placeholder.
 	emptyAuthorsLabel: "",
 });
+
+/**
+ * The records a content page may show: its people, organizations and
+ * events layouts list them by id or by query, and a schedule names its
+ * event.
+ */
+export async function getPageRecords() {
+	const [people, organizations, events] = await Promise.all([
+		loadCollection("people"),
+		loadCollection("organizations"),
+		loadCollection("events"),
+	]);
+	return toContentPageRecords(
+		{ people, organizations, events },
+		{
+			siteKey: siteConfig.siteKey,
+			now: site.now,
+			timeZone: site.timeZone,
+			homeOrganizationId: siteConfig.homeOrganizationId,
+		},
+	);
+}
