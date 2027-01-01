@@ -1,4 +1,5 @@
 import { useCanvasVisibility } from "@/components/ui/configurator3d/CanvasVisibilityContext";
+import { resolveSitePath } from "@/utils/url";
 import { useAnimations, useGLTF } from "@react-three/drei";
 import { useFrame, useThree } from "@react-three/fiber";
 import type React from "react";
@@ -9,7 +10,8 @@ type Vec3 = [number, number, number];
 
 export interface GLBModelProps extends React.ComponentProps<"group"> {
 	/**
-	 * Public URL to the GLB asset.
+	 * Public URL to the GLB asset. A root-relative path is resolved under the
+	 * site's base path, so the models load on previews too.
 	 */
 	url: string;
 	/**
@@ -42,7 +44,7 @@ export default function GLBModel({
 	animationNames,
 	...props
 }: GLBModelProps) {
-	const gltf = useGLTF(url);
+	const gltf = useGLTF(resolveSitePath(url));
 	const groupRef = useRef<Group>(null);
 	const { actions } = useAnimations(gltf.animations ?? [], groupRef);
 	const invalidate = useThree((state) => state.invalidate);

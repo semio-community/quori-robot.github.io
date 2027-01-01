@@ -55,8 +55,12 @@ export default function Header({ currentPath, navCollections }: HeaderProps) {
 			homeLinkClassName={quoriHomeLinkClassName}
 			homeLinkContent={
 				<>
-					<img src="/brand.svg" alt={siteConfig.title} className="size-5 dark:hidden block" />
-					<img src="/brand-dark.svg" alt={siteConfig.title} className="size-5 hidden dark:block" />
+					<img src={url("brand.svg")} alt={siteConfig.title} className="size-5 dark:hidden block" />
+					<img
+						src={url("brand-dark.svg")}
+						alt={siteConfig.title}
+						className="size-5 hidden dark:block"
+					/>
 					<strong className="block z-10 mb-0 ms-2 text-base xl:text-xl hover:opacity-90 whitespace-nowrap uppercase text-foreground">
 						{siteConfig.title.charAt(0)}
 						<span className="text-xs xl:text-sm">{siteConfig.title.slice(1)}</span>
