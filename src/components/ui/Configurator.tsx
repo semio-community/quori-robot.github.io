@@ -116,18 +116,18 @@ export default function Configurator({
 		<div className="w-full">
 			<div className="mb-6 text-center space-y-2">
 				<h3 className="text-2xl font-semibold text-foreground">{title}</h3>
-				<p className="text-color-600 dark:text-color-400 text-sm sm:text-base">{subtitle}</p>
+				<p className="text-color-600 text-sm sm:text-base">{subtitle}</p>
 			</div>
 
 			<div className="grid gap-6 lg:grid-cols-[1.1fr_1.3fr]">
 				<div className="flex flex-col gap-4">
 					<div className="rounded-lg border border-border-subtle bg-special-lighter/60 p-4">
-						<p className="text-xs uppercase tracking-wide text-color-600 dark:text-color-400 mb-1">
+						<p className="text-xs uppercase tracking-wide text-color-600 mb-1">
 							Current configuration
 						</p>
 						<p className="text-lg font-semibold text-foreground">{activeCombo.label}</p>
 						{activeCombo.description ? (
-							<p className="text-sm text-color-600 dark:text-color-400 mt-1">
+							<p className="text-sm text-color-600 mt-1">
 								{activeCombo.description}
 							</p>
 						) : null}

@@ -233,7 +233,7 @@ export function ModuleCarousel({
 							aria-label="Previous configuration"
 							className={clsx(
 								"group h-8 w-8 inline-flex items-center justify-center rounded-full transition-all duration-150",
-								"text-color-600 dark:text-color-400 hover:text-foreground hover:bg-surface/60",
+								"text-color-600 hover:text-foreground hover:bg-surface/60",
 								"hover:shadow-sm hover:ring-1 hover:ring-accent-three/20 active:scale-95",
 								"focus:outline-none focus-visible:ring focus-visible:ring-accent-three/70",
 							)}
@@ -279,7 +279,7 @@ export function ModuleCarousel({
 							aria-label="Next configuration"
 							className={clsx(
 								"group h-8 w-8 inline-flex items-center justify-center rounded-full transition-all duration-150",
-								"text-color-600 dark:text-color-400 hover:text-foreground hover:bg-surface/60",
+								"text-color-600 hover:text-foreground hover:bg-surface/60",
 								"hover:shadow-sm hover:ring-1 hover:ring-accent-three/20 active:scale-95",
 								"focus:outline-none focus-visible:ring focus-visible:ring-accent-three/70",
 							)}
