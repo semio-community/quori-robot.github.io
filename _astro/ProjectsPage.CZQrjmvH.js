@@ -1,2 +1,0 @@
-import{t as e}from"./ConnectSection.BHVRuJkH.js";import{a as t}from"./dist.D8QRIKYu.js";import{H as n}from"./proxy.Det4aIyy.js";var r=n();function i({projects:n,content:i}){return(0,r.jsx)(t,{projects:n,content:i,baseUrl:`/`,footerSection:(0,r.jsx)(e,{})})}export{i as default};
-//# sourceMappingURL=ProjectsPage.CZQrjmvH.js.map

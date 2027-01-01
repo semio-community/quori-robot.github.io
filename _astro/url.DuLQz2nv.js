@@ -1,0 +1,2 @@
+import{B as e,V as t}from"./dist.D4VQLNd_.js";var n=`/`;function r(e=``,r=n){return t(e,r)}function i(t,r=n){return e(t,r)}function a(){return r(`/`)}export{i as n,r,a as t};
+//# sourceMappingURL=url.DuLQz2nv.js.map
