@@ -1,6 +1,6 @@
 // site.config installs the site context read below. Importing it here
 // guarantees it has run first, whatever order a page imports modules in.
-import "@/site.config";
+import { siteConfig } from "@/site.config";
 import { type CollectionEntry, getCollection } from "astro:content";
 import {
 	createCollectionQueries,
@@ -69,6 +69,7 @@ export const {
 	// star: an entry featured through an active press item or award
 	// ranks with the featured entries and counts as a featured event.
 	featuredRanking: "propagated",
+	homeOrganizationId: siteConfig.homeOrganizationId,
 	// A study with no listed contributors renders no author line here,
 	// rather than an "Unknown Authors" placeholder.
 	emptyAuthorsLabel: "",
