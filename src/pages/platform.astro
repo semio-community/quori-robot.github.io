@@ -1,19 +1,6 @@
 ---
-import SiteShell from "@/layouts/SiteShell.astro";
-import PlatformPage from "@/react-pages/platform/PlatformPage";
-
-const meta = {
-  title: "Platform",
-  description:
-    "Explore the modular design, configuration builder, and evolution of the Quori social robot platform.",
-};
-const ogImage = "/og/platform.png";
+import DataPage from "@/layouts/DataPage.astro";
+import data from "@/page-data/platform.json";
 ---
 
-    <SiteShell
-  title={meta.title}
-  description={meta.description}
-  ogImage={ogImage}
->
-      <PlatformPage client:load />
-    </SiteShell>
+<DataPage data={data} />

@@ -48,12 +48,11 @@ src/
 │   ├── projects.astro
 │   ├── hardware/[...slug].astro
 │   └── ...
-├── react-pages/          React page components (used as Astro islands)
-│   └── home/
-│       ├── HomePage.tsx
-│       └── sections/
+├── page-data/            Pages as data: text and sections, one JSON file a page
+├── react-pages/          Pages that are code
 ├── layouts/
-│   └── SiteShell.astro   Root HTML layout
+│   ├── SiteShell.astro   Root HTML layout
+│   └── DataPage.astro    Draws a page from its page data
 ├── components/
 │   ├── BaseHead.astro    Meta tags, OG, favicons
 │   ├── layout/           Header.tsx, Footer.tsx, SkipLink.tsx
@@ -147,6 +146,8 @@ Edit or add MDX files in `ecosystem-content-hub/content/<type>/`, then run the s
 See `@semio-community/ecosystem-content-schema` for the full schema per collection.
 
 ## Adding Pages
+
+**Page of text and sections**: Add `src/page-data/my-page.json` and a route that passes it to `DataPage`, as `src/pages/index.astro` does. See AGENTS.md.
 
 **Static page**: Add `src/pages/my-page.astro`, import `SiteShell`, render content.
 

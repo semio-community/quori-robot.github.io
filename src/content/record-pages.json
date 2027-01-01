@@ -1,0 +1,11 @@
+{
+	"elsewhere": {
+		"/events/hri-2026-meta-special-session/": "https://semio.community/events/hri-2026-meta-special-session/",
+		"/events/humanoids-2026/": "https://semio.community/events/humanoids-2026/",
+		"/hardware/ommie/": "https://semio.community/hardware/ommie/"
+	},
+	"preferred": {
+		"/events/hri-2026-tutorial/": "https://vizij.ai/events/hri-2026-tutorial/",
+		"/events/hri-2027-tutorial/": "https://vizij.ai/events/hri-2027-tutorial/"
+	}
+}

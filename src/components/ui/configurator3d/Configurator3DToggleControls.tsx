@@ -435,7 +435,7 @@ export function Configurator3DToggleControls({
 							desktopExpanded ? "opacity-100" : "hidden opacity-0 pointer-events-none",
 						)}
 					>
-						<p className="text-xs uppercase tracking-wide text-color-600 dark:text-color-400">
+						<p className="text-xs uppercase tracking-wide text-color-600">
 							Modules
 						</p>
 					</div>
@@ -452,7 +452,7 @@ export function Configurator3DToggleControls({
 								"inline-flex items-center justify-center rounded-md border border-border-subtle bg-surface/40 hover:bg-surface/70",
 								"h-8 w-10 transition-colors duration-150 focus:outline-none focus-visible:ring focus-visible:ring-accent-three/70",
 								"shrink-0",
-								"text-color-600 dark:text-color-400 hover:text-foreground",
+								"text-color-600 hover:text-foreground",
 							)}
 						>
 							{renderChevronGlyph(desktopExpanded ? "left" : "right")}

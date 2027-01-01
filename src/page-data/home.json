@@ -1,0 +1,313 @@
+{
+	"meta": {
+		"title": "Home",
+		"description": "A Community-Driven Modular Research Platform.",
+		"ogImage": "/og/home.png"
+	},
+	"hero": {
+		"layout": "component",
+		"title": "Quori",
+		"name": "quori.module-carousel"
+	},
+	"sections": [
+		{
+			"id": "about",
+			"label": "About Quori",
+			"blocks": [
+				{
+					"kind": "box",
+					"look": "highlight",
+					"tone": "accent-three",
+					"children": [
+						{
+							"kind": "prose",
+							"look": "statement",
+							"text": "Quori is a not-for-profit, low-cost, modular, open-source social robot platform designed *with* the HRI community *for* the HRI community."
+						},
+						{
+							"kind": "cta",
+							"layout": "grid",
+							"buttons": [
+								{
+									"href": "#mission",
+									"label": "Our Mission",
+									"variant": "primary"
+								},
+								{
+									"href": "#strategy",
+									"label": "Our Strategy",
+									"variant": "secondary"
+								},
+								{
+									"href": "#platforms",
+									"label": "Our Platforms",
+									"variant": "tertiary"
+								},
+								{
+									"href": "#values",
+									"label": "Our Values",
+									"variant": "primary"
+								},
+								{
+									"href": "#contributors",
+									"label": "Our Contributors",
+									"variant": "default"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "mission",
+			"title": "Our Mission",
+			"intro": "We aim to bridge the accessibility gap and accelerate research and development for human-robot interaction (HRI), and to address the replication crisis to solidify HRI as a scientific discipline.",
+			"variant": "primary",
+			"blocks": [
+				{
+					"kind": "box",
+					"look": "surfaceLighter",
+					"children": [
+						{
+							"kind": "prose",
+							"look": "statement",
+							"text": "We are building an HRI ecosystem where anyone can access the same tools, move faster from idea to impact, and replicate results with confidence."
+						},
+						{
+							"kind": "pillars",
+							"items": [
+								{
+									"icon": "solar:test-tube-line-duotone",
+									"title": "Accessible for every lab",
+									"description": "Transparent bills of materials, kits, and onboarding that let new teams join without prohibitive cost or complexity."
+								},
+								{
+									"icon": "solar:stopwatch-line-duotone",
+									"title": "Faster experimentation",
+									"description": "Reference behaviors, quick-start robot configurations, and study templates keep researchers focused on new insights."
+								},
+								{
+									"icon": "solar:copy-line-duotone",
+									"title": "Reproducible by default",
+									"description": "Shared protocols and cross-lab comparisons that tackle the replication crisis and strengthen HRI as a science."
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "strategy",
+			"title": "Our Strategy",
+			"intro": "We are building a shared platform for HRI hardware and software, and building a community through resources, events, and collaboration.",
+			"variant": "secondary",
+			"blocks": [
+				{
+					"kind": "box",
+					"look": "surfaceLighter",
+					"children": [
+						{
+							"kind": "prose",
+							"look": "statement",
+							"text": "We align the community around a common platform and shared rituals—resources, events, and collaboration channels—so improvements spread quickly and newcomers are never alone."
+						},
+						{
+							"kind": "pillars",
+							"tone": "accent-one",
+							"columns": 2,
+							"items": [
+								{
+									"icon": "solar:global-line-duotone",
+									"title": "Shared platform",
+									"description": "Open-source Quori hardware and HRI software modules so upgrades ripple across every team instead of staying siloed."
+								},
+								{
+									"icon": "solar:book-2-line-duotone",
+									"title": "Community resources",
+									"description": "Documentation, starter kits, and learning paths that make contributing, teaching, and deploying straightforward."
+								},
+								{
+									"icon": "solar:square-academic-cap-line-duotone",
+									"title": "Events and learning",
+									"description": "Workshops, tutorials, and demos where we share what's working, surface challenges, and onboard new collaborators."
+								},
+								{
+									"icon": "solar:hand-stars-line-duotone",
+									"title": "Collaboration network",
+									"description": "Pair labs, partners, and students to co-develop modules, replicate studies, and evaluate systems together."
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "platforms",
+			"title": "Our Platforms",
+			"intro": "The Quori platform offers social robot hardware and HRI software tools, a replication studies network, and community events.",
+			"variant": "tertiary",
+			"blocks": [
+				{
+					"kind": "box",
+					"look": "surfaceLighter",
+					"children": [
+						{
+							"kind": "prose",
+							"look": "statement",
+							"text": "The platform combines modular Quori hardware, an HRI software stack, and community programming so teams can build, test, and compare results together."
+						},
+						{
+							"kind": "pillars",
+							"tone": "accent-three",
+							"items": [
+								{
+									"icon": "solar:square-transfer-horizontal-line-duotone",
+									"title": "Quori robot hardware",
+									"description": "A reconfigurable social robot with modular components based on a standard hardware interface, and reference builds for varied research needs."
+								},
+								{
+									"icon": "solar:programming-line-duotone",
+									"title": "HRI software tools",
+									"description": "Open-source software for low-level to high-level control and sensing; no-code tools for rapidly creating, deploying, and sharing functionality."
+								},
+								{
+									"icon": "solar:three-squares-line-duotone",
+									"title": "Research studies network",
+									"description": "Coordinated studies and shared datasets to support replication efforts and benchmark results across sites to strengthen findings."
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "values",
+			"title": "Our Values",
+			"variant": "default",
+			"intro": "We are a friendly and rebellious community that values collaboration, innovation, and inclusivity in HRI.",
+			"blocks": [
+				{
+					"kind": "box",
+					"look": "surfaceLighter",
+					"children": [
+						{
+							"kind": "prose",
+							"look": "statement",
+							"text": "We welcome curious builders and researchers, celebrate bold ideas, and design with accessibility and representation in mind."
+						},
+						{
+							"kind": "pillars",
+							"tone": "gradient",
+							"columns": 2,
+							"items": [
+								{
+									"icon": "solar:emoji-funny-square-line-duotone",
+									"title": "Friendly & rebellious",
+									"description": "We keep HRI approachable, question conventions, and share openly to move the field forward."
+								},
+								{
+									"icon": "solar:hand-shake-line-duotone",
+									"title": "Collaboration first",
+									"description": "We co-create hardware, software, and studies, giving credit, mentorship, and visibility along the way."
+								},
+								{
+									"icon": "solar:rocket-2-line-duotone",
+									"title": "Innovative by default",
+									"description": "We prototype quickly, test in the open, and turn research insights into reusable tools for everyone."
+								},
+								{
+									"icon": "solar:earth-line-duotone",
+									"title": "Inclusive practice",
+									"description": "We design for diverse users and contributors, centering access, safety, and representation in every release."
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "contributors",
+			"layout": "organizations",
+			"style": "list",
+			"title": "Contributors",
+			"variant": "tertiary",
+			"intro": "Sustaining open, reproducible HRI research through multidisciplinary collaboration among academia, industry, and the public sector. The Quori project is made possible through the contributions of partners spanning academia, industry, and government.",
+			"ids": [
+				"university-of-pennsylvania",
+				"oregon-state-university",
+				"semio-community",
+				"semio-ai",
+				"ologic-inc",
+				"orbbec",
+				"ik-studio",
+				"peerbots",
+				"nsf"
+			],
+			"after": [
+				{
+					"kind": "prose",
+					"text": "The development of Quori v2 is supported by NSF IIS grants [#2235042](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2235042) and [#2235043](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2235043). The development of Quori v1 was supported by NSF CNS grants [#1513108](https://www.nsf.gov/awardsearch/show-award?AWD_ID=1513108) and [#1513275](https://www.nsf.gov/awardsearch/show-award?AWD_ID=1513275)."
+				},
+				{
+					"kind": "cta",
+					"layout": "grid",
+					"buttons": [
+						{
+							"href": "/contributors",
+							"label": "See Contributors",
+							"variant": "tertiary"
+						},
+						{
+							"href": "https://donate.semio.community/b/00w3cv77McUD6Ob2A7a7C01",
+							"label": "Support the Quori Project",
+							"variant": "tertiary"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "connect",
+			"title": "Connect With Us",
+			"intro": "Join our community and stay informed about our initiatives",
+			"variant": "tertiary",
+			"blocks": [
+				{
+					"kind": "box",
+					"look": "muted",
+					"children": [
+						{
+							"kind": "cta",
+							"layout": "grid",
+							"buttons": [
+								{
+									"href": "https://donate.semio.community/b/00w3cv77McUD6Ob2A7a7C01",
+									"label": "Make a Donation",
+									"ariaLabel": "Make a donation",
+									"variant": "primary"
+								},
+								{
+									"href": "mailto:info@semio.ai",
+									"label": "Contact Us",
+									"ariaLabel": "Email info@semio.ai",
+									"variant": "secondary"
+								},
+								{
+									"href": "https://forms.gle/RaU4n2BHMzENj94f8",
+									"label": "Join the Mailing List",
+									"ariaLabel": "Join the Quori mailing list",
+									"variant": "tertiary"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

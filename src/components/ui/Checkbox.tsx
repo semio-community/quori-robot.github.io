@@ -109,7 +109,7 @@ export default function Checkbox({
 				</div>
 				<div className="flex-1">
 					<p className="font-semibold text-foreground">{label}</p>
-					{helper ? <p className="text-xs text-color-600 dark:text-color-400">{helper}</p> : null}
+					{helper ? <p className="text-xs text-color-600">{helper}</p> : null}
 				</div>
 			</div>
 		</RadixCheckbox.Root>
