@@ -4,5 +4,8 @@
 		"/events/humanoids-2026/": "https://semio.community/events/humanoids-2026/",
 		"/hardware/ommie/": "https://semio.community/hardware/ommie/"
 	},
-	"preferred": {}
+	"preferred": {
+		"/events/hri-2026-tutorial/": "https://vizij.ai/events/hri-2026-tutorial/",
+		"/events/hri-2027-tutorial/": "https://vizij.ai/events/hri-2027-tutorial/"
+	}
 }
